@@ -1,7 +1,7 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
-# AND Gate Data
+
 X = np.array([
     [0, 0],
     [0, 1],
@@ -11,7 +11,7 @@ X = np.array([
 
 Y = np.array([0, 0, 0, 1])
 
-# Initialize weights and bias
+
 w1 = np.random.rand()
 w2 = np.random.rand()
 b = np.random.rand()
@@ -20,7 +20,7 @@ lr = 0.1
 epochs = 20
 
 
-# Step Activation Function
+
 def step(x):
     if x >= 0:
         return 1
@@ -28,7 +28,7 @@ def step(x):
         return 0
 
 
-# Training the Perceptron
+
 for epoch in range(epochs):
 
     for i in range(len(X)):
@@ -65,7 +65,7 @@ for i in range(len(X)):
     print(X[i], "->", output)
 
 
-# ---------------- Plot ----------------
+
 
 plt.figure(figsize=(6, 6))
 
